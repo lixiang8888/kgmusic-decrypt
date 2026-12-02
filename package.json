@@ -1,0 +1,26 @@
+{
+  "name": "kgmusic-decrypt",
+  "version": "1.0.0",
+  "description": "酷狗 KGM/KGMA/VPR 加密音乐解密：WASM 内核 + FLAC 无损校验",
+  "main": "decode.mjs",
+  "type": "commonjs",
+  "scripts": {
+    "decrypt": "node decode.mjs"
+  },
+  "keywords": [
+    "kgm",
+    "kgma",
+    "kugou",
+    "flac",
+    "unlock-music",
+    "decrypt"
+  ],
+  "author": "lixiang8888",
+  "license": "MIT",
+  "dependencies": {
+    "@xhacker/kgmwasm": "^1.0.0"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}

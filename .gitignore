@@ -1,0 +1,11 @@
+node_modules/
+*.flac
+*.kgm
+*.kgma
+*.vpr
+成品/
+原始加密文件/
+.DS_Store
+Thumbs.db
+hs_err_pid*.log
+replay_pid*.log
